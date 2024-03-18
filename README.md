@@ -13,7 +13,9 @@
 > [Task](.task/.Task.md)
 
 ## ***Check List***
+- [X] Load Ref
 - [ ] Any
 
 ## Change Log
 + **0.1 - Git Init**
++ **0.1.1 - Load Ref**
