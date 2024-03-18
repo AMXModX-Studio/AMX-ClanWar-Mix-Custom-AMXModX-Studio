@@ -10,7 +10,7 @@
 
 ## Technical Task
 ***Description (Clent)*** 
-> [Task](.Task.md)
+> [Task](.task/.Task.md)
 
 ## ***Check List***
 - [ ] Any
