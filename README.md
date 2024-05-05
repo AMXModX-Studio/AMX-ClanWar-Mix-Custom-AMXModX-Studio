@@ -14,7 +14,27 @@
 
 ## ***Check List***
 - [X] Load Ref
-- [ ] Any
+- [ ] 30 rounds + OT
+- [ ] FriedlyFire
+- [ ] Warmup
+- [ ] Round Time
+- [ ] Time for players connecting
+- [ ] Change commands
+- [ ] Money
+- [ ] Pause
+- [ ] Surrender
+- [ ] Knockback
+- [ ] Assistean System
+- [ ] Damager
+- [ ] ScreenFade
+- [ ] Round Sound
+- [ ] End Sound
+- [ ] MVP System
+- [ ] Match result
+- [ ] Data Table Match
+- [ ] Close server
+- [ ] Pass Conecting
+- [ ] Antycheat
 
 ## Change Log
 + **0.1 - Git Init**
