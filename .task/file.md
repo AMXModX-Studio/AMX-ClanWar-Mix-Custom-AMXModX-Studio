@@ -54,3 +54,35 @@ MVP считается тот, кто убил большее кол-во игр
     4. Античит (серверный античит для блокировки ВХ, АимБот, БХ и им подобным)
 
     5. Оптимизация ( сервер должен стабильно работать на 1 виртуальном ядре и 512-700 мб ОЗУ)
+
+
+Таблица игроков:
+- id
+- SteamID
+- NickName
+- ClanID
+- Kills
+- Deaths
+- Assisteans
+- MVP
+- Plant
+- Defuse
+
+Таблица кланов (команд):
+- ID
+- Name
+- Leader
+- Rating
+- Win
+- Lose
+
+Таблица матчей:
+- ID
+- ClanID (x2)
+- ScoreTeam (x2)
+- Kill (x10)
+- Death (x10)
+- Assitean (x10)
+- MVP (x10)
+- Plant (x10)
+- Defuse (x10)
